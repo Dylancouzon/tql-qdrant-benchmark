@@ -1,0 +1,51 @@
+qid	query	bm25	dense	hybrid	bm25_rm3tql	hybrid_rm3tql	hybrid>>bge	bm25>>tql	hybrid>>tql	hybrid_rm3tql>>tql
+1	what is the origin of COVID-19	0.3375	0.3933	0.4638	0.5205	0.5095	0.5634	0.5774	0.5917	0.5064
+2	how does the coronavirus respond to changes in the weather	0.1331	0.9149	0.4886	0.8085	0.9306	1.0000	1.0000	1.0000	1.0000
+3	will SARS-CoV2 infected people develop immunity? Is cross protection possible?	0.4066	0.6001	0.3945	0.7663	0.7046	0.8988	0.9256	0.9302	0.9302
+4	what causes death from Covid-19?	0.1610	0.3629	0.3159	0.2895	0.4153	0.6198	0.6484	0.2677	0.2677
+5	what drugs have been active against SARS-CoV or SARS-CoV-2 in animal studies?	0.6549	0.5795	0.6933	0.4243	0.5383	0.7605	0.3361	0.4630	0.4312
+6	what types of rapid testing for Covid-19 have been developed?	0.8390	0.1541	0.4308	0.9052	0.4419	0.7799	1.0000	0.9653	1.0000
+7	are there serological tests that detect antibodies to coronavirus?	0.8486	0.8900	0.9052	0.7163	0.7799	0.8900	0.7799	0.7799	0.7799
+8	how has lack of testing availability led to underreporting of true incidence of Covid-19?	0.7650	0.0694	0.3693	0.8200	0.5523	0.9207	0.4709	0.6372	0.7223
+9	how has COVID-19 affected Canada	0.2601	0.3679	0.4167	0.2192	0.3800	0.3144	0.2648	0.0636	0.0636
+10	has social distancing had an impact on slowing the spread of COVID-19?	1.0000	0.4074	0.7878	0.9450	0.7491	0.9033	0.8832	0.9103	0.9450
+11	what are the guidelines for triaging patients infected with coronavirus?	0.6029	0.2869	0.5955	0.6670	0.4853	0.6379	0.5954	0.3165	0.3165
+12	what are best practices in hospitals and at home in maintaining quarantine?	0.0900	0.3577	0.2571	0.1016	0.1500	0.1929	0.3428	0.3842	0.3842
+13	what are the transmission routes of coronavirus?	0.6891	0.7355	0.6952	0.7910	0.8195	0.8367	0.7966	0.7859	0.7859
+14	what evidence is there related to COVID-19 super spreaders	0.8241	0.8141	0.8898	0.8241	0.8898	0.4174	0.7952	0.7952	0.7952
+15	how long can the coronavirus live outside the body	0.3761	0.3516	0.3603	0.3312	0.4657	0.6229	0.3699	0.5255	0.5255
+16	how long does coronavirus remain stable  on surfaces?	0.3591	0.7168	0.5580	0.7004	0.7344	0.8943	0.8510	0.7799	0.7799
+17	are there any clinical trials available for the coronavirus	0.7982	0.6926	0.8257	0.8815	0.8685	0.9574	0.8468	0.9286	0.9286
+18	what are the best masks for preventing infection by Covid-19?	0.5732	0.6265	0.6998	0.9243	0.7883	0.7777	0.8938	0.7543	0.7543
+19	what type of hand sanitizer is needed to destroy Covid-19?	0.7123	0.5228	0.7351	0.7536	0.6772	0.7523	0.6493	0.7273	0.7273
+20	are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?	1.0000	0.5469	0.7799	1.0000	0.7799	1.0000	0.9266	0.7218	0.7218
+21	what are the mortality rates overall and in specific populations	0.5313	0.5529	0.4285	0.8168	0.6575	0.8165	0.7313	0.5870	0.5870
+22	are cardiac complications likely in patients with COVID-19?	0.9364	0.8630	1.0000	1.0000	1.0000	0.9241	1.0000	0.8701	0.9364
+23	what kinds of complications related to COVID-19 are associated with hypertension?	0.6530	0.9669	0.8630	1.0000	1.0000	0.8580	0.9351	0.8790	0.8790
+24	what kinds of complications related to COVID-19 are associated with diabetes	0.9216	0.5922	0.7605	0.8900	0.6891	1.0000	0.8426	0.5249	0.5249
+25	which biomarkers predict the severe clinical course of 2019-nCOV infection?	0.5508	0.5342	0.6762	0.8403	0.7094	0.9337	0.8166	0.8166	0.9216
+26	what are the initial symptoms of Covid-19?	0.7168	0.4035	0.6137	0.4893	0.5233	1.0000	0.3878	0.1370	0.1370
+27	what is known about those infected with Covid-19 but are asymptomatic?	0.8984	1.0000	1.0000	0.9335	1.0000	1.0000	0.9261	0.8415	0.8415
+28	what evidence is there for the value of hydroxychloroquine in treating Covid-19?	0.7257	0.5869	0.5362	0.7718	0.6414	1.0000	0.9364	0.8669	0.8669
+29	which SARS-CoV-2 proteins-human proteins interactions indicate potential for drug targets. Are there approved drugs that can be repurposed based on this information?	0.8121	0.8782	0.8611	0.8338	0.9083	0.7749	0.8621	0.8621	0.8621
+30	is remdesivir an effective treatment for COVID-19	0.9450	0.9633	0.9608	0.9633	1.0000	1.0000	0.9669	0.9574	0.8790
+31	How does the coronavirus differ from seasonal flu?	0.3042	0.6988	0.6503	0.2974	0.6370	0.5263	0.5463	0.4784	0.4784
+32	Does SARS-CoV-2 have any subtypes, and if so what are they?	0.6489	0.4252	0.7116	0.7640	0.8084	0.7868	0.6633	0.8474	0.8474
+33	What vaccine candidates are being tested for Covid-19?	0.6955	0.5041	0.5494	0.5639	0.4307	0.6023	0.7799	0.5654	0.6524
+34	What are the longer-term complications of those who recover from COVID-19?	0.3133	0.2457	0.2358	0.6856	0.5929	0.7069	0.7136	0.2457	0.2457
+35	What new public datasets are available related to COVID-19?	0.3936	0.1765	0.1732	0.3917	0.1799	0.6430	0.6699	0.4800	0.5521
+36	What is the protein structure of the SARS-CoV-2 spike?	1.0000	0.9052	0.9266	0.9306	0.8864	1.0000	0.9450	0.9574	0.9574
+37	What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?	0.5254	0.6323	0.6347	0.7577	0.8162	0.8245	0.7792	0.8165	0.8165
+38	What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?	0.9608	0.6612	0.8626	0.9322	0.8508	1.0000	0.7835	0.7143	0.7143
+39	What is the mechanism of cytokine storm syndrome on the COVID-19?	0.8568	0.9290	0.8900	0.8900	0.8900	0.9208	0.8186	0.8221	0.8221
+40	What are the observed mutations in the SARS-CoV-2 genome and how often do the mutations occur?	0.9241	0.9633	1.0000	0.9322	1.0000	1.0000	1.0000	0.8900	0.8900
+41	What are the impacts of COVID-19 among African-Americans that differ from the rest of the U.S. population?	0.8390	1.0000	0.9266	0.9653	1.0000	0.8482	0.9216	0.9450	0.9450
+42	Does Vitamin D impact COVID-19 prevention and treatment?	0.7004	0.9653	0.8874	0.8935	1.0000	0.9608	0.9450	1.0000	1.0000
+43	How has the COVID-19 pandemic impacted violence in society, including violent crimes?	0.6603	1.0000	0.9306	0.6418	0.9149	0.8604	0.7952	0.8365	0.8365
+44	How much impact do masks have on preventing the spread of the COVID-19?	0.7962	0.8757	0.8334	0.9227	0.9033	1.0000	0.9450	0.9574	0.9574
+45	How has the COVID-19 pandemic impacted mental health?	0.8757	0.6245	0.7903	0.7325	0.6376	0.5768	0.7324	0.6520	0.6520
+46	what evidence is there for dexamethasone as a treatment for COVID-19?	0.5054	0.9682	0.7663	0.8365	1.0000	1.0000	0.9337	1.0000	1.0000
+47	what are the health outcomes for children who contract COVID-19?	0.3590	0.3647	0.4537	0.6650	0.4788	0.6563	0.8900	0.5088	0.7581
+48	what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?	0.7215	1.0000	0.9526	0.9302	1.0000	0.8611	0.7560	0.9052	0.8048
+49	do individuals who recover from COVID-19 show sufficient immune response, including antibody levels and T-cell mediated immunity, to prevent re-infection?	0.4378	0.8204	0.6844	0.5993	0.8974	0.6309	0.8508	0.8426	0.7789
+50	what is known about an mRNA vaccine for the SARS-CoV-2 virus?	0.5740	0.7422	0.6753	0.6886	0.7179	0.6094	0.6817	0.6753	0.6740

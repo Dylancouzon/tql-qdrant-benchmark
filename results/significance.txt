@@ -1,0 +1,5 @@
+hybrid >> bge          vs hybrid >> tql           delta +0.0850  wins/ties/losses 33/2/15  p=0.0034
+hybrid >> bge          vs hybrid_rm3tql >> tql    delta +0.0776  wins/ties/losses 32/2/16  p=0.0074
+hybrid >> bge          vs bm25_rm3tql             delta +0.0623  wins/ties/losses 34/1/15  p=0.0047
+hybrid >> tql          vs hybrid                  delta +0.0383  wins/ties/losses 29/1/20  p=0.1957
+bm25_rm3tql            vs hybrid                  delta +0.0610  wins/ties/losses 32/2/16  p=0.0233

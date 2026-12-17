@@ -1,0 +1,9 @@
+bm25                         nDCG@10 0.6443  R@100 0.1245
+dense                        nDCG@10 0.6447  R@100 0.1319
+hybrid                       nDCG@10 0.6780  R@100 0.1401
+bm25_rm3tql                  nDCG@10 0.7390  R@100 0.1425
+hybrid_rm3tql                nDCG@10 0.7286  R@100 0.1491
+hybrid >> bge                nDCG@10 0.8012  R@100 0.1401
+bm25 >> tql                  nDCG@10 0.7702  R@100 0.1245
+hybrid >> tql                nDCG@10 0.7162  R@100 0.1401
+hybrid_rm3tql >> tql         nDCG@10 0.7237  R@100 0.1491
